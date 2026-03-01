@@ -309,4 +309,22 @@ export const Icons = {
             </defs>
         </svg>
     ),
+    STOCKIcon: (props: React.SVGProps<SVGSVGElement>) => (
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width={24}
+            height={24}
+            fill="none"
+            {...props}
+        >
+            <g clipPath="url(#a)">
+                <path fill="#9B74F0" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2Z" />
+            </g>
+            <defs>
+                <clipPath id="a">
+                    <path fill="#fff" d="M0 0h24v24H0z" />
+                </clipPath>
+            </defs>
+        </svg>
+    )
 };

@@ -9,10 +9,10 @@ import { BrowserRouter } from "react-router-dom";
 createRoot(document.getElementById("root")!).render(
     <BrowserRouter>
     <StrictMode>
-        {/* <AntdProvider> */}
+         <AntdProvider> 
         {/* <Auth/> */}
         <App/>
-        {/* </AntdProvider> */}
+      </AntdProvider> 
     </StrictMode>,
     </BrowserRouter>
 );

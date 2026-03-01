@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { MembersPage } from "../features";
+import { InvertoryPage, MembersPage } from "../features";
+import ProfilSide from "../features/profil";
 
 interface Iroutes {
     id: number;
@@ -30,7 +31,7 @@ export const routes: Iroutes[] = [
         id: 4,
 
         path: "/inventory",
-        elements: "Inventor",
+        elements: <InvertoryPage />,
     },
     {
         id: 5,
@@ -49,5 +50,11 @@ export const routes: Iroutes[] = [
 
         path: "/payment",
         elements: "Payment",
+    },
+    {
+        id: 8,
+
+        path: "/profil",
+        elements: <ProfilSide/>,
     },
 ];
